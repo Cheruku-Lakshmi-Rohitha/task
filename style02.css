@@ -1,0 +1,85 @@
+body {
+  background: #f4f7fa;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.paytm-cards-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 18px;
+  margin: 40px auto;
+  padding: 24px 20px;
+  background: #fff;
+  border-radius: 18px;
+  max-width: 900px;
+  box-shadow: 0 6px 26px #0001;
+}
+
+.paytm-card {
+  background: #f6fafe;
+  border-radius: 14px;
+  text-align: center;
+  padding: 18px 13px 16px 13px;
+  min-width: 110px;
+  box-shadow: 0 2px 8px #0001;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow 0.2s, background 0.2s;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.paytm-card .card-icon {
+  font-size: 2.1rem;
+  color: #03baff;
+  margin-bottom: 7px;
+}
+
+.paytm-card .card-title {
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.paytm-card .card-subtitle {
+  font-size: 0.93rem;
+  color: #6d6d6d;
+}
+
+.paytm-card.active, .paytm-card:hover {
+  background: #e6f9fa;
+  border: 2px solid #03baff;
+  box-shadow: 0 8px 20px #03baff22;
+}
+
+.paytm-card.download {
+  background: #002970;
+  color: #fff;
+  min-width: 150px;
+  padding-top: 20px;
+  border: none;
+  justify-content: center;
+}
+
+.paytm-card.download button {
+  background: #19f6e8;
+  color: #002970;
+  border: none;
+  border-radius: 13px;
+  padding: 6px 16px;
+  margin-top: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .paytm-cards-row {
+    flex-wrap: wrap;
+    gap: 9px;
+    max-width: 97vw;
+  }
+  .paytm-card {
+    min-width: 100px;
+  }
+}
